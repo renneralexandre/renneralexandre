@@ -17,6 +17,7 @@ jobs:
       - name: Generate cards
         env:
           SUMMARY_GITHUB_TOKEN: ${{ secrets.SUMMARY_GITHUB_TOKEN }}
+          ANALYTICS_EXTRA_REPOS: ${{ secrets.ANALYTICS_EXTRA_REPOS }}
         run: python3 scripts/engineering_analytics.py
       - name: Publish cards
         run: |
