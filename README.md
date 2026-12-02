@@ -5,13 +5,13 @@
 
 ### CTO | Engineering Director | Technology Leader
 
-*Building technology, empowering teams and driving innovation.*
+*Connecting people, technology and business strategy.*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rennersilva/)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:renner.alexandre@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/guizox)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/renneralexandre)
 
-![Profile Views](https://komarev.com/ghpvc/?username=guizox&color=blueviolet&style=flat-square&label=PROFILE+VIEWS)
+![Profile Views](https://komarev.com/ghpvc/?username=renneralexandre&color=blueviolet&style=flat-square&label=PROFILE+VIEWS)
 
 </div>
 
@@ -19,16 +19,16 @@
 
 ## 👨‍💻 About Me
 
-I'm a Brazilian technology leader based in São Paulo, passionate about software engineering, building high-performing teams and turning complex business challenges into scalable technology solutions.
+I'm a Brazilian technology leader based in São Paulo, passionate about software engineering, building high-performing teams and transforming business challenges into scalable technology solutions.
 
 - 💻 CTO / Engineering Director
-- 🚀 Passionate about technology and innovation
+- 🚀 Technology and innovation enthusiast
 - 🏗️ Software architecture and engineering excellence
 - 👥 Engineering leadership and team development
 - 🇧🇷 Brazilian, based in São Paulo, Brazil
-- 💍 Happily married
+- 💍 Married
 - ✈️ Travel enthusiast
-- 📚 Continuous learner
+- 📚 Lifelong learner
 
 ## 🎯 Professional Focus
 
@@ -77,11 +77,11 @@ mindset:
 
 <div align="center">
 
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=guizox&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true"/>
+<img height="170em" src="https://github-readme-stats.vercel.app/api?username=renneralexandre&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true"/>
 
-<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=guizox&layout=compact&langs_count=8&theme=tokyonight&hide_border=true"/>
+<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=renneralexandre&layout=compact&langs_count=8&theme=tokyonight&hide_border=true"/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=guizox&theme=tokyonight&hide_border=true"/>
+<img width="70%" src="https://streak-stats.demolab.com?user=renneralexandre&theme=tokyonight&hide_border=true"/>
 
 </div>
 
@@ -89,7 +89,7 @@ mindset:
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=guizox&theme=tokyo-night&hide_border=true&area=true"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=renneralexandre&theme=tokyo-night&hide_border=true&area=true"/>
 
 </div>
 
@@ -98,9 +98,9 @@ mindset:
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/guizox/guizox/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/guizox/guizox/output/github-contribution-grid-snake.svg">
-  <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/guizox/guizox/output/github-contribution-grid-snake.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/renneralexandre/renneralexandre/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/renneralexandre/renneralexandre/output/github-contribution-grid-snake.svg">
+  <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/renneralexandre/renneralexandre/output/github-contribution-grid-snake.svg">
 </picture>
 
 </div>
@@ -109,9 +109,9 @@ mindset:
 
 <div align="center">
 
-### Let's connect and build something meaningful.
+### Great technology starts with great people.
 
-*Technology is about people, purpose and impact.*
+*Engineering excellence. Meaningful innovation. Business impact.*
 
 [![LinkedIn](https://img.shields.io/badge/Let's_connect-LinkedIn-0077B5?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/rennersilva/)
 
