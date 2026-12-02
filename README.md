@@ -102,17 +102,18 @@ I'm a Brazilian technology leader based in São Paulo, passionate about software
 
 ---
 
+
 ## 📊 GitHub Analytics
 
 <div align="center">
 
-<img width="98%" alt="GitHub Profile Details" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=renneralexandre&theme=tokyonight"/>
+<img width="98%" alt="GitHub Profile Details" src="./profile-summary-card-output/tokyonight/0-profile-details.svg"/>
 
-<img width="49%" alt="GitHub Statistics" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=renneralexandre&theme=tokyonight"/>
-<img width="49%" alt="Repositories per Language" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=renneralexandre&theme=tokyonight"/>
+<img width="49%" alt="Repositories per Language" src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg"/>
+<img width="49%" alt="Most Committed Languages" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg"/>
 
-<img width="49%" alt="Most Committed Languages" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=renneralexandre&theme=tokyonight"/>
-<img width="49%" alt="Productive Time" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=renneralexandre&theme=tokyonight&utcOffset=-3"/>
+<img width="49%" alt="GitHub Statistics" src="./profile-summary-card-output/tokyonight/3-stats.svg"/>
+<img width="49%" alt="Productive Time" src="./profile-summary-card-output/tokyonight/4-productive-time.svg"/>
 
 </div>
 
@@ -123,6 +124,7 @@ I'm a Brazilian technology leader based in São Paulo, passionate about software
 <img width="98%" alt="GitHub Contribution Streak" src="https://streak-stats.demolab.com?user=renneralexandre&theme=tokyonight&hide_border=true"/>
 
 </div>
+
 
 ---
 
