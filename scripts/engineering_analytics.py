@@ -58,32 +58,41 @@ def bars(title,items):
     return svg(title,body,height)
 
 def snake(dates, now):
-    counts=collections.Counter(dates)
-    start=now-datetime.timedelta(days=363)
-    start-=datetime.timedelta(days=(start.weekday()+1)%7)
-    weeks=(now-start).days//7+1
-    size=12; gap=3; step=size+gap; x0=12; y0=48
-    width=x0*2+weeks*step; height=195
-    colors=['#292e42','#33467c','#3d59a1','#5679c9','#7aa2f7']
-    cells=[]; points=[]
+    counts = collections.Counter(str(d)[:10] for d in dates)
+    start = now - datetime.timedelta(days=364)
+    start -= datetime.timedelta(days=(start.weekday()+1)%7)
+    weeks = (now-start).days//7+1
+    step, size, x0, y0 = 15, 12, 20, 62
+    width, height = x0*2+weeks*step, 225
+    colors = ['#292e42','#0e4429','#006d32','#26a641','#56d364']
+    cells, points, labels = [], [], []
+    last_month = None
     for w in range(weeks):
+        first = start + datetime.timedelta(days=w*7)
+        if first.month != last_month:
+            labels.append(f'<text x="{x0+w*step}" y="53" fill="#a9b1d6" font-size="10">{first.strftime("%b")}</text>')
+            last_month = first.month
         for d in range(7):
-            day=start+datetime.timedelta(days=w*7+d)
-            if day>now: continue
-            n=counts[day]; level=0 if not n else 1 if n<3 else 2 if n<8 else 3 if n<20 else 4
-            x=x0+w*step; y=y0+d*step
-            cells.append(f'<rect x="{x}" y="{y}" width="{size}" height="{size}" rx="2" fill="{colors[level]}"/>')
+            day = first + datetime.timedelta(days=d)
+            if day > now: continue
+            n = counts[day.isoformat()]
+            level = 0 if not n else 1 if n<3 else 2 if n<8 else 3 if n<20 else 4
+            x,y = x0+w*step,y0+d*step
+            cells.append(f'<rect x="{x}" y="{y}" width="{size}" height="{size}" rx="2" fill="{colors[level]}"><title>{day.isoformat()}: {n} commits</title></rect>')
         for d in (range(7) if w%2==0 else range(6,-1,-1)):
-            if start+datetime.timedelta(days=w*7+d)<=now:
+            if first+datetime.timedelta(days=d)<=now:
                 points.append((x0+w*step+size/2,y0+d*step+size/2))
-    path='M '+' L '.join(f'{x:g},{y:g}' for x,y in points)
-    # Return along the same route to avoid jumping across the grid.
-    path+=' L '+' L '.join(f'{x:g},{y:g}' for x,y in reversed(points[:-1]))
-    animation=''
-    for i in range(5):
-        animation+=f'<circle r="{5-i*.45}" fill="#bb9af7" opacity="{1-i*.12}"><animateMotion path="{path}" dur="65s" begin="{-i*.16}s" repeatCount="indefinite"/></circle>'
-    total=sum(n for day,n in counts.items() if start.isoformat()<=day<=now.isoformat())
-    return f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}"><rect width="100%" height="100%" rx="12" fill="#1a1b26"/><g font-family="Arial,sans-serif"><text x="12" y="29" fill="#7aa2f7" font-size="18" font-weight="bold">Engineering Snake · {total:,} commits</text>{"".join(cells)}{animation}<text x="12" y="176" fill="#c0caf5" font-size="12">All accessible branches · unique authored commits · {start.isoformat()} to {now.isoformat()}</text></g></svg>'
+    route = points + list(reversed(points[:-1]))
+    path = 'M '+' L '.join(f'{x:g},{y:g}' for x,y in route)
+    import math
+    length = sum(math.hypot(x-u,y-v) for (u,v),(x,y) in zip(route,route[1:]))
+    # A single continuous stroke, with a static visible fallback.
+    tail = 65
+    animation = f'<path d="{path}" fill="none" stroke="#bb9af7" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="{tail} {length-tail}" stroke-dashoffset="0"><animate attributeName="stroke-dashoffset" from="0" to="{-length}" dur="55s" repeatCount="indefinite"/></path>'
+    total = sum(n for day,n in counts.items() if start.isoformat()<=day<=now.isoformat())
+    active = sum(1 for day,n in counts.items() if n and start.isoformat()<=day<=now.isoformat())
+    legend = ''.join(f'<rect x="{width-100+i*15}" y="184" width="12" height="12" rx="2" fill="{c}"/>' for i,c in enumerate(colors))
+    return f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}"><rect width="100%" height="100%" rx="12" fill="#1a1b26"/><g font-family="Arial,sans-serif"><text x="20" y="29" fill="#7aa2f7" font-size="18" font-weight="bold">Engineering Snake · {total:,} commits · {active} active days</text>{"".join(labels)}{"".join(cells)}{animation}{legend}<text x="20" y="194" fill="#c0caf5" font-size="12">All accessible branches · unique authored commits</text><text x="20" y="212" fill="#a9b1d6" font-size="11">{start.isoformat()} to {now.isoformat()}</text></g></svg>'
 
 def render(commits,langs,n):
     dates=list(commits.values()); years=collections.Counter(d[:4] for d in dates); months=collections.Counter(d[:7] for d in dates)
