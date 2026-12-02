@@ -1,17 +1,15 @@
 
 <div align="center">
 
-# Hi, I'm Renner Alexandre 👋
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,50:414868,100:7aa2f7&height=200&section=header&text=Renner%20Alexandre&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=CTO%20%7C%20Engineering%20Director%20%7C%20Technology%20Leader&descAlignY=60&descSize=16"/>
 
-### CTO | Engineering Director | Technology Leader
-
-*Connecting people, technology and business strategy.*
+### Connecting people, technology and business strategy.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rennersilva/)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:renner.alexandre@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/renneralexandre)
 
-![Profile Views](https://komarev.com/ghpvc/?username=renneralexandre&color=blueviolet&style=flat-square&label=PROFILE+VIEWS)
+![Profile Views](https://komarev.com/ghpvc/?username=renneralexandre&color=7aa2f7&style=flat-square&label=PROFILE+VIEWS)
 
 </div>
 
@@ -19,38 +17,61 @@
 
 ## 👨‍💻 About Me
 
-I'm a Brazilian technology leader based in São Paulo, passionate about software engineering, building high-performing teams and transforming business challenges into scalable technology solutions.
+I'm a Brazilian technology leader based in São Paulo, passionate about software engineering, building high-performing teams and transforming complex business challenges into scalable technology solutions.
 
 - 💻 CTO / Engineering Director
-- 🚀 Technology and innovation enthusiast
+- 🚀 Passionate about technology and innovation
 - 🏗️ Software architecture and engineering excellence
 - 👥 Engineering leadership and team development
+- 🎯 Business-oriented technology strategy
 - 🇧🇷 Brazilian, based in São Paulo, Brazil
 - 💍 Married
 - ✈️ Travel enthusiast
 - 📚 Lifelong learner
 
+---
+
 ## 🎯 Professional Focus
 
-```yaml
-leadership:
-  - Technology Strategy
-  - Engineering Management
-  - Team Development
-  - Engineering Culture
+<table>
+<tr>
+<td valign="top" width="33%">
 
-engineering:
-  - Software Architecture
-  - Scalable Systems
-  - Software Engineering
-  - Technical Excellence
+### Leadership
 
-mindset:
-  - Business-oriented Technology
-  - Continuous Improvement
-  - Innovation
-  - People First
-```
+- Technology Strategy
+- Engineering Management
+- Team Development
+- Engineering Culture
+- Technical Leadership
+
+</td>
+<td valign="top" width="33%">
+
+### Engineering
+
+- Software Architecture
+- Scalable Systems
+- Software Engineering
+- Technical Excellence
+- Engineering Practices
+
+</td>
+<td valign="top" width="33%">
+
+### Business
+
+- Digital Transformation
+- Technology Innovation
+- Business Alignment
+- Continuous Improvement
+- Value Creation
+
+</td>
+</tr>
+</table>
+
+---
 
 ## 🛠️ Technologies & Tools
 
@@ -71,27 +92,39 @@ mindset:
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white)
 
+### Development Tools
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+
 </div>
+
+---
 
 ## 📊 GitHub Analytics
 
 <div align="center">
 
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=renneralexandre&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true"/>
+<img width="98%" alt="GitHub Profile Details" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=renneralexandre&theme=tokyonight"/>
 
-<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=renneralexandre&layout=compact&langs_count=8&theme=tokyonight&hide_border=true"/>
+<img width="49%" alt="GitHub Statistics" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=renneralexandre&theme=tokyonight"/>
+<img width="49%" alt="Repositories per Language" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=renneralexandre&theme=tokyonight"/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=renneralexandre&theme=tokyonight&hide_border=true"/>
+<img width="49%" alt="Most Committed Languages" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=renneralexandre&theme=tokyonight"/>
+<img width="49%" alt="Productive Time" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=renneralexandre&theme=tokyonight&utcOffset=-3"/>
 
 </div>
 
-## 📈 Contribution Activity
+## 🔥 Contribution Streak
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=renneralexandre&theme=tokyo-night&hide_border=true&area=true"/>
+<img width="98%" alt="GitHub Contribution Streak" src="https://streak-stats.demolab.com?user=renneralexandre&theme=tokyonight&hide_border=true"/>
 
 </div>
+
+---
 
 ## 🐍 Contribution Snake
 
@@ -100,7 +133,7 @@ mindset:
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/renneralexandre/renneralexandre/output/github-contribution-grid-snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/renneralexandre/renneralexandre/output/github-contribution-grid-snake.svg">
-  <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/renneralexandre/renneralexandre/output/github-contribution-grid-snake.svg">
+  <img width="100%" alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/renneralexandre/renneralexandre/output/github-contribution-grid-snake.svg">
 </picture>
 
 </div>
@@ -111,10 +144,10 @@ mindset:
 
 ### Great technology starts with great people.
 
-*Engineering excellence. Meaningful innovation. Business impact.*
+**Engineering excellence. Meaningful innovation. Business impact.**
 
-[![LinkedIn](https://img.shields.io/badge/Let's_connect-LinkedIn-0077B5?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/rennersilva/)
+[![LinkedIn](https://img.shields.io/badge/Let's_Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rennersilva/)
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer)
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,50:414868,100:7aa2f7&height=120&section=footer"/>
 
 </div>
